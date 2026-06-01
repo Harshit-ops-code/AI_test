@@ -1,0 +1,55 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+backend/.venv*/
+backend/venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Databases and generated runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+*_output.txt
+*output*.txt
+*_error.txt
+*error*.txt
+*_errors.txt
+*errors*.txt
+*_log.txt
+*log*.txt
+backend/available_models.txt
+backend/models_list_clean.txt
+backend/models_result.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
